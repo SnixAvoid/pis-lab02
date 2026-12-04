@@ -1,20 +1,48 @@
-    {% load static %}
-    <!doctype html><html lang="ru"><head>
-    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Практикум по веб-разработке</title>
-    <link rel="stylesheet" href="{% static 'pages/index.css' %}"></head><body><main>
-    <header><h1><img src="{% static 'pages/notebook.png' %}" width="30" height="30" alt="Блокнот"> Практикум по веб-разработке</h1><p>Первая страница Django</p></header>
-    <section class="lists">
-      <div><h4>Что понадобится</h4><ul><li>Python</li><li>Django</li><li>Редактор</li><li>Браузер</li></ul></div>
-      <div><h4>Порядок действий</h4><ol><li>Запустить сервер</li><li>Открыть страницу</li><li>Проверить HTML</li><li>Проверить стили</li></ol></div>
-    </section>
-    <h2>План занятий</h2>
-    <div class="scroll"><table><thead><tr><th scope="col">Этап</th><th scope="col">Тема</th><th scope="col">Файл</th><th scope="col">Действие</th><th scope="col">Результат</th><th scope="col">Проверка</th></tr></thead><tbody><tr><td>1</td><td>Python</td><td>manage.py</td><td>Запуск</td><td>Сервер</td><td>Консоль</td></tr>
-<tr><td>2</td><td>Маршруты</td><td>urls.py</td><td>Переход</td><td>Адрес</td><td>Браузер</td></tr>
-<tr><td>3</td><td>Ответ</td><td>views.py</td><td>Запрос</td><td>HTML</td><td>Заголовки</td></tr>
-<tr><td>4</td><td>Шаблон</td><td>index.html</td><td>Разметка</td><td>Списки</td><td>DOM</td></tr>
-<tr><td>5</td><td>Таблица</td><td>index.html</td><td>Данные</td><td>Строки</td><td>Браузер</td></tr>
-<tr><td>6</td><td>Стили</td><td>index.css</td><td>Подключение</td><td>Оформление</td><td>Network</td></tr>
-<tr><td>7</td><td>Картинка</td><td>notebook.png</td><td>Загрузка</td><td>Логотип</td><td>Network</td></tr></tbody></table></div>
-    <p><a href="{% url 'hello' %}">Приветствие HTML</a> · <a href="{% url 'plain' %}">Обычный текст</a> · <a href="{% url 'index' %}">Шаблон без CSS</a></p>
-    </main></body></html>
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практикум по веб-разработке</title>
+  <link rel="stylesheet" href="{% static 'pages/index.css' %}">
+</head>
+<body>
+  <h1><img src="{% static 'pages/notebook.png' %}" width="30" height="30" alt="Блокнот"> Практикум по веб-разработке</h1>
+  <p>Первая страница Django</p>
+  <h4>Что понадобится</h4>
+  <ul>
+    <li>Python</li>
+    <li>Django</li>
+    <li>Редактор</li>
+    <li>Браузер</li>
+  </ul>
+  <h4>Порядок действий</h4>
+  <ol>
+    <li>Запустить сервер</li>
+    <li>Открыть страницу</li>
+    <li>Проверить HTML</li>
+    <li>Проверить стили</li>
+  </ol>
+  <h2>План занятий</h2>
+  <table>
+    <thead>
+      <tr><th scope="col">Этап</th><th scope="col">Тема</th><th scope="col">Файл</th><th scope="col">Действие</th><th scope="col">Результат</th><th scope="col">Проверка</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>Python</td><td>manage.py</td><td>Запуск</td><td>Сервер</td><td>Консоль</td></tr>
+      <tr><td>2</td><td>Маршруты</td><td>urls.py</td><td>Переход</td><td>Адрес</td><td>Браузер</td></tr>
+      <tr><td>3</td><td>Ответ</td><td>views.py</td><td>Запрос</td><td>HTML</td><td>Заголовки</td></tr>
+      <tr><td>4</td><td>Шаблон</td><td>index.html</td><td>Разметка</td><td>Списки</td><td>DOM</td></tr>
+      <tr><td>5</td><td>Таблица</td><td>index.html</td><td>Данные</td><td>Строки</td><td>Браузер</td></tr>
+      <tr><td>6</td><td>Стили</td><td>index.css</td><td>Подключение</td><td>Оформление</td><td>Network</td></tr>
+      <tr><td>7</td><td>Картинка</td><td>notebook.png</td><td>Загрузка</td><td>Логотип</td><td>Network</td></tr>
+    </tbody>
+  </table>
+  <p>
+    <a href="{% url 'hello' %}">Приветствие HTML</a> |
+    <a href="{% url 'plain' %}">Обычный текст</a> |
+    <a href="{% url 'index' %}">Шаблон без CSS</a>
+  </p>
+</body>
+</html>
